@@ -1,6 +1,6 @@
 # RmdSketch — macOS Portfolio
 
-Personal portfolio of **Muhamad Ramadani** (RmdSketch) — AI/ML, Computer Vision, and MLOps enthusiast based in Yogyakarta, Indonesia.
+Personal portfolio of **Muhamad Ramadani** (RmdSketch) — Fullstack Dev enthusiast based in Yogyakarta, Indonesia.
 
 Instead of a normal scrolling page, the site is a small macOS desktop: a menu bar, a dock, draggable windows, and working apps. Every icon opens something real — there are no dead controls.
 
